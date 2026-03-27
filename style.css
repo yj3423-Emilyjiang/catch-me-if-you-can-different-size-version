@@ -1,0 +1,37 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #111;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+canvas {
+  display: block;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 0.9);
+  border: 1px solid #333;
+  z-index: 1; /* 确保 Canvas 在底层 */
+}
+
+/* 针对 sketch.js 中创建的 HTML 元素的 CSS */
+input {
+  box-sizing: border-box; /* 确保 padding 不影响尺寸 */
+  border-radius: 5px;
+  z-index: 2; /* 确保输入框在 Canvas 上方或旁边，这里我们用绝对定位放在下面 */
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  z-index: 2;
+}
+
+button:hover {
+  background-color: #45a049;
+}
